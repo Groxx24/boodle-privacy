@@ -1,12 +1,12 @@
 # Bordle privacy policy
 
-Dec 13, 2026 · @Someone
+Dec 13, 2026
 
 ## Summary
 
 Bordle collects no personal information you type or choose to share: there are no accounts, no sign-in and no ads. To keep the app working and improve it, Bordle uses Google Firebase to receive anonymous usage statistics and crash reports. Your game progress stays on your device.
 
-This policy applies to the Bordle app on Android and iOS. Bordle is made by \[developer name\] (“we”, “us”).
+This policy applies to the Bordle app on Android and iOS. Bordle is made by Pavel Parrado Marin.
 
 ## What Bordle collects
 
@@ -61,4 +61,4 @@ We will post any change on this page and update the date at the top. Significant
 
 ## Contact
 
-Questions about this policy or your data: \[contact email\].
+Questions about this policy or your data: pavelparradomarin@gmail.com.
